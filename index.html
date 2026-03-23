@@ -1,53 +1,186 @@
 <!DOCTYPE html>
- <html lang="en">
- <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Registration Form</title>
- </head>
- <body>
-    <form action="login.html">
-      <label>Name:</label>
-    <input type="text" placeholder="Enter name" name="name" required><br/><br/>
-    <label>Email:</label>
-    <input type="email" placeholder="Enter email" name="email" required><br/><br/>
-    <label>Password:</label>
-    <input type="Password" placeholder="Enter Password" name="Password" required><br/><br/>
-    <label>Confirm Password:</label>
-    <input type="Password" placeholder="Confirm Password" name="Password" required><br/><br/>
-    <label>Mobile Number:</label>
-    <input type="tel" placeholder="Enter Mobile number" name="number" required><br/>
-    <p>Gender:</p>
-    <input type="radio" name="gender" id="gmale" value="Male">
-    <label for="gmale">Male</label>
-    <input type="radio" name="gender" id="gfemale" value="Female">
-    <label for="gfemale">Female</label>
-    <br/>
-    <p>Educational Qualification:</p>
-    <div>
-    <input type="checkbox" value="10th">10th
-    <input type="checkbox" value="Inter">Inter
-    <input type="checkbox" value="Diploma">Diploma
-    <input type="checkbox" value="Btech">Btech
-    <input type="checkbox" value="Bsc">Bsc
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form</title>
+  <style>
+    body {
+      background-image: url("https://png.pngtree.com/background/20250111/original/pngtree-motivational-and-inspirational-quote-on-brown-note-book-picture-image_15466344.jpg");
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-size: cover;
+      min-height: 90vh;
+    }
+
+    .parent-container {
+      background-color: burlywood;
+      width: 40%;
+      text-align: center;
+      padding: 3px 10px 10px 10px;
+      font-family: sans-serif;
+      margin: 12% auto 0% auto;
+      border-radius: 10px;
+      margin-left: 35%;
+      margin-right: 35%;
+    }
+
+    .parent-container h3 {
+      text-align: center;
+    }
+
+    .parent-container a {
+      color: black;
+      font-weight: bold;
+
+
+    }
+
+    .form-field {
+      margin: 5% 0%;
+
+
+    }
+
+    .form-field input {
+      padding: 10px;
+      width: 80%;
+      font-size: 0.8rem;
+      border: 1px solid rgba(0, 0, 0, 0.5);
+      border-radius: 5px;
+    }
+
+    .form-radio,
+    .check-box,
+    select,
+    textarea {
+      margin: 15px 0;
+    }
+
+    .form-radio {
+      text-align: left;
+      margin-left: 10%;
+    }
+
+    .check-box {
+      text-align: left;
+      margin-left: 10%;
+    }
+
+    select {
+      width: 85%;
+      padding: 8px;
+      border-radius: 5px;
+    }
+
+    textarea {
+      width: 85%;
+      padding: 10px;
+      border-radius: 5px;
+    }
+
+
+    .check-box label {
+      display: block;
+      margin: 5px 0;
+    }
+
+
+
+
+
+
+
+
+
+
+
+    .btn-grad {
+      background-image: linear-gradient(to right, #f46b45 0%, #eea849 51%, #f46b45 100%);
+
+      margin: 10px;
+      width:50%;
+      margin-left: 20%;
+      padding: 15px 45px;
+      text-align: center;
+      text-transform: uppercase;
+      transition: 0.5s;
+      background-size: 200% auto;
+      color: white;
+      box-shadow: 0 0 20px #eee;
+      border-radius: 10px;
+      display: block;
+      outline: none;
+      border: none;
+    }
+
+    .btn-grad:hover {
+      background-position: right center;
+      color: #fff;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+  <form class="parent-container" action="login.html">
+    <h3>Registration</h3>
+    <div class="form-field">
+      <input type="text" placeholder="Enter name" name="name" required>
     </div>
-    <p>City:<p>
-    <select>
+
+    <div class="form-field">
+      <input type="email" placeholder="Enter email" name="email" required>
+    </div>
+    <div class="form-field">
+      <input type="Password" placeholder="Enter Password" name="Password" required>
+    </div>
+    <div class="form-field">
+      <input type="Password" placeholder="Confirm Password" name="Password" required>
+    </div>
+
+    <div class="form-field">
+      <input type="tel" placeholder="Enter Mobile number" name="number" required>
+    </div>
+    <div class="form-field">
+      <select>
+        <option value="">Select Your Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+      </select>
+    </div>
+    <div class="check-box">
+      <p>Educational Details:</p>
+      <input type="checkbox" value="10th">10th
+      <input type="checkbox" value="Inter">Inter
+      <input type="checkbox" value="Diploma">Diploma
+      <input type="checkbox" value="Btech">Btech
+      
+    </div>
+
+
+    <div class="form-field">
+      <select>
         <option value="">Select Your City</option>
         <option value="Hyderabad">Hyderabad</option>
         <option value="Vijayawada">Vijayawada</option>
         <option value="Banglore">Banglore</option>
         <option value="Vizag">Vizag</option>
         <option value="Vizianagaram">Vizianagaram</option>
-    </select>
-    <p>Address:</p>
-    <textarea placeholder="Enter Address"></textarea>
-    <br/><br/>
-    <input type="submit" value="Register">
-   </form>
-   <p>
-   Already have an account? 
-   <a href="./login.html">Login here</a>
-   </p>
- </body>
- </html>
+      </select>
+    </div>
+    <div class="form-field">
+      <textarea rows="5" columns="40" placeholder="Enter Address"></textarea>
+    </div>
+    <div class="form-field">
+      <button class="btn-grad">Register</button>
+    </div>
+    <div class="form-field">
+      Have already an account ?
+      <a href="./login.html">Login here</a>
+    </div>
+  </form>
+</body>
+
+</html>
